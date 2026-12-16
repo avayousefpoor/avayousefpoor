@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" />
+  <img src="./photo_2026-12-16_23-29-33.jpg" width="100%" />
 </p>
 # Hi there! 👋 I'm Ava
 
