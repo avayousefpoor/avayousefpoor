@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there! 👋 I'm Ava
 
-<!--
-**avayousefpoor/avayousefpoor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | Data Science Enthusiast | Machine Learning Learner
 
-Here are some ideas to get you started:
+I'm passionate about Python programming, building backend applications, and exploring the world of data and artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🐍 Python Developer
+- ⚡ Familiar with FastAPI for backend development
+- 📊 Studied Data Science
+- 🤖 Currently learning Machine Learning
+- 💡 Always curious about new technologies and challenges
+
+### 🛠️ Technologies & Skills
+- **Programming:** Python
+- **Backend:** FastAPI
+- **Data Science:** Data Analysis & Data Science
+- **Currently Exploring:** Machine Learning
+
+### 📫 Connect With Me
+- Telegram: [@AvaYsp](https://t.me/AvaYsp)
+- Instagram: [ava_ysp](https://instagram.com/ava_ysp)
