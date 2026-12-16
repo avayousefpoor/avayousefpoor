@@ -1,22 +1,54 @@
+
 # Hi there! 👋 I'm Ava
 
 ### Python Developer | Data Science Enthusiast | Machine Learning Learner
 
 I'm passionate about Python programming, building backend applications, and exploring the world of data and artificial intelligence.
 
+---
+
 ### 🚀 About Me
+
 - 🐍 Python Developer
 - ⚡ Familiar with FastAPI for backend development
 - 📊 Studied Data Science
 - 🤖 Currently learning Machine Learning
 - 💡 Always curious about new technologies and challenges
 
-### 🛠️ Technologies & Skills
-- **Programming:** Python
-- **Backend:** FastAPI
-- **Data Science:** Data Analysis & Data Science
-- **Currently Exploring:** Machine Learning
+---
+
+### 🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,git,github,vscode" />
+</p>
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/pandas/150458" height="40" alt="Pandas" />
+  <img src="https://cdn.simpleicons.org/numpy/013243" height="40" alt="NumPy" />
+</p>
+
+---
+
+### 📚 Currently Learning
+
+- Machine Learning
+- Data Analysis
+- Artificial Intelligence
+
+---
 
 ### 📫 Connect With Me
-- Telegram: [@AvaYsp](https://t.me/AvaYsp)
-- Instagram: [ava_ysp](https://instagram.com/ava_ysp)
+
+<p align="left">
+  <a href="https://t.me/AvaYsp">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/ava_ysp">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+---
+
+⭐ Thanks for visiting my profile!
