@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.png" width="100%" />
+</p>
 # Hi there! 👋 I'm Ava
 
 ### Python Developer | Data Science Enthusiast | Machine Learning Learner
