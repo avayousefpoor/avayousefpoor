@@ -48,7 +48,7 @@ I'm passionate about Python programming, building backend applications, and expl
   <a href="https://instagram.com/ava_ysp">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="www.linkedin.com/in/ava-yousefpour">
+  <a href="https://www.linkedin.com/in/ava-yousefpoor">
     <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" />
   </a>
 </p>
