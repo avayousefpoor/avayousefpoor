@@ -1,3 +1,5 @@
+![Ava Yousefpoor Banner](./bluegithub.jpg)
+
 # Hi there! 👋 I'm Ava
 
 ### Python Developer | Data Science Enthusiast | Machine Learning Learner
