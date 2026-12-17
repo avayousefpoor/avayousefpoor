@@ -1,4 +1,4 @@
-![Ava Yousefpoor Banner](./bluegithub.jpg)
+![Ava Yousefpoor Banner](./Gemini_Generated_Image.jpeg)
 
 # Hi there! 👋 I'm Ava
 
