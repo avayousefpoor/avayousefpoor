@@ -1,4 +1,4 @@
-![Ava Yousefpoor Banner](./goldgithub.jpeg)
+![Ava Yousefpoor Banner](./bluegithub.jpg)
 
 # Hi there! 👋 I'm Ava
 
