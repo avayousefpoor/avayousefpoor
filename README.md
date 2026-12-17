@@ -2,15 +2,15 @@
 
 ### Python Developer | Data Science Enthusiast | Machine Learning Learner
 
-I'm passionate about Python programming, building backend applications and Telegram bots, and exploring the world of data and artificial intelligence.
+I'm passionate about Python programming, building backend applications, and exploring the world of data and artificial intelligence.
 
 ---
 
 ### 🚀 About Me
 
-- 🐍 Python Developer building backend apps and Telegram bots
-- ⚡ Working with **FastAPI**, **Uvicorn**, and **aiogram**
-- 📊 Studied Data Science (**NumPy**, **Pandas**, **Matplotlib**)
+- 🐍 Python Developer
+- ⚡ Familiar with FastAPI for backend development
+- 📊 Studied Data Science
 - 🤖 Currently learning Machine Learning
 - 💡 Always curious about new technologies and challenges
 
@@ -19,15 +19,12 @@ I'm passionate about Python programming, building backend applications and Teleg
 ### 🛠️ Technologies & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,git,github,vscode" alt="Python, FastAPI, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,git,github,vscode" />
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/aiogram-2CA5E0?style=for-the-badge" alt="aiogram" />
-  <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge" alt="Uvicorn" />
+  <img src="https://cdn.simpleicons.org/pandas/150458" height="40" alt="Pandas" />
+  <img src="https://cdn.simpleicons.org/numpy/013243" height="40" alt="NumPy" />
 </p>
 
 ---
@@ -44,10 +41,10 @@ I'm passionate about Python programming, building backend applications and Teleg
 
 <p align="left">
   <a href="https://t.me/AvaYsp">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
   <a href="https://instagram.com/ava_ysp">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
 
